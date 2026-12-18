@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [1.5.2] - 2026-12-18
 
+### Added
+
+* Adding `debhelper-compat=12` to build dependencies in debian/control.
+
 ### Changed
 
 * Updating `update-env.sh` for newr Python versions.

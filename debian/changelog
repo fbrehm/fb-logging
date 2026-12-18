@@ -1,6 +1,7 @@
 fb-logging (1.5.2) all; urgency=medium
 
   * Updating update-env.sh for newer Python versions.
+  * Adding debhelper-compat=12 to build dependencies in debian/control.
 
  -- Frank Brehm <frank.brehm@pixelpark.com>  Fri, 18 Dec 2026 14:20:55 +0100
 
