@@ -15,6 +15,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 * Updating `update-env.sh` for newr Python versions.
 
+### Removed
+
+* Removing `debian/compat` in favor of debhelper-compat in debian/control.
+
 ## [1.5.1] - 2026-06-11
 
 ### Changed
