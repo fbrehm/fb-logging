@@ -1,4 +1,4 @@
-fb-logging (1.5.2) UNRELEASED; urgency=medium
+fb-logging (1.5.2) all; urgency=medium
 
   * Updating update-env.sh for newer Python versions.
 
