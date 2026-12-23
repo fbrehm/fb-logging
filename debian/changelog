@@ -1,4 +1,4 @@
-fb-logging (1.5.3) UNRELEASED; urgency=medium
+fb-logging (1.5.3) all; urgency=medium
 
   * No change build for testing changes on build chain.
 
